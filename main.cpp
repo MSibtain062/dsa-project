@@ -40,7 +40,6 @@ struct Request
     int quantity;
 };
 
-// ================= INPUT FUNCTIONS =================
 
 int getInt(string message)
 {
@@ -95,7 +94,6 @@ string getDate()
     return buffer;
 }
 
-// ================= BINARY SEARCH TREE =================
 
 struct Node
 {
@@ -374,7 +372,6 @@ public:
     }
 };
 
-// ================= LINKED LIST =================
 
 struct TransactionNode
 {
@@ -534,7 +531,6 @@ public:
     }
 };
 
-// ================= STACK =================
 
 class UndoStack
 {
@@ -570,7 +566,6 @@ public:
     }
 };
 
-// ================= QUEUE =================
 
 class ReplenishmentQueue
 {
@@ -636,7 +631,6 @@ public:
     }
 };
 
-// ================= GLOBAL OBJECTS =================
 
 BST inventory;
 TransactionList history;
@@ -644,8 +638,6 @@ UndoStack undoStack;
 ReplenishmentQueue requests;
 
 int nextTransactionID = 1;
-
-// ================= TRANSACTION FUNCTION =================
 
 void recordTransaction(Product p, string type, int quantity)
 {
@@ -1153,7 +1145,6 @@ void displayMenu()
 
     cout << "========================================\n";
 }
-
 
 int main()
 {
