@@ -1142,7 +1142,6 @@ void displayMenu()
     cout << "15. Sort Products\n";
     cout << "16. Inventory Summary\n";
     cout << "0. Exit\n";
-
     cout << "========================================\n";
 }
 
