@@ -662,8 +662,6 @@ void recordTransaction(Product p, string type, int quantity)
     history.saveTransactions();
 }
 
-// ================= PRODUCT MANAGEMENT =================
-
 void addProduct()
 {
     Product p;
@@ -793,7 +791,6 @@ void deleteProduct()
     }
 }
 
-// ================= STOCK MANAGEMENT =================
 
 void stockIn()
 {
@@ -875,7 +872,6 @@ void stockOut()
     cout << "Remaining Quantity: " << p->quantity << endl;
 }
 
-// ================= UNDO OPERATION =================
 
 void undoOperation()
 {
@@ -905,7 +901,6 @@ void undoOperation()
     cout << "Restored Quantity: " << p->quantity << endl;
 }
 
-// ================= LOW STOCK REPORT =================
 
 void lowStockReport()
 {
@@ -958,7 +953,6 @@ void outOfStockReport()
         cout << "No out-of-stock products.\n";
 }
 
-// ================= SORTING =================
 
 void sortProducts()
 {
@@ -990,7 +984,6 @@ void sortProducts()
         return;
     }
 
-    // Selection Sort
 
     for (int i = 0; i < total - 1; i++)
     {
@@ -1029,7 +1022,6 @@ void sortProducts()
     }
 }
 
-// ================= INVENTORY REPORT =================
 
 void inventoryReport()
 {
@@ -1069,7 +1061,6 @@ void inventoryReport()
          << fixed << setprecision(2) << totalValue << endl;
 }
 
-// ================= REPLENISHMENT QUEUE =================
 
 void addReplenishmentRequest()
 {
@@ -1134,7 +1125,6 @@ void processReplenishment()
     cout << "New Quantity: " << p->quantity << endl;
 }
 
-// ================= MAIN MENU =================
 
 void displayMenu()
 {
@@ -1164,7 +1154,6 @@ void displayMenu()
     cout << "========================================\n";
 }
 
-// ================= MAIN FUNCTION =================
 
 int main()
 {
